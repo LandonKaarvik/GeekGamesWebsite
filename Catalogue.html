@@ -1,0 +1,186 @@
+<!doctype html>
+
+<!-- Geek Games Catalogue Page -->
+
+<html>
+
+<head>
+
+	<title>Catalogue | Geek Games</title>
+	<link rel="icon" type="image/png" href="GeekGamesWebsite/Images/Geek_Games_Logo.svg">
+	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Reset.css">
+	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Stylesheet.css">
+
+	<style>
+		#catalogue {
+			width: 80%;
+			margin: auto;
+			padding-top: 110px;
+			padding-bottom: 40px;
+		}
+
+		.catalogue-heading {
+			margin-bottom: 25px;
+		}
+
+		.catalogue-heading h1 {
+			margin-bottom: 10px;
+			text-indent: 0;
+		}
+
+		.category-navigation {
+			display: flex;
+			gap: 10px;
+			margin-bottom: 20px;
+		}
+
+		.category-button {
+			padding: 10px 16px;
+			border: 1px solid #005bc4;
+			border-radius: 5px;
+			color: white;
+			text-decoration: none;
+			background-color: #070623;
+		}
+
+		.category-button:hover,
+		.category-button.active {
+			background-color: #005bc4;
+		}
+
+		.catalogue-product-grid {
+			display: grid;
+			grid-template-columns: 1fr 1fr 1fr;
+			gap: 20px;
+		}
+
+		.catalogue-product-card {
+			width: 100%;
+			margin: 0;
+			box-sizing: border-box;
+		}
+
+		.product-image {
+			width: 100%;
+			height: 180px;
+			object-fit: cover;
+			border-radius: 5px;
+			display: block;
+		}
+
+		.product-name {
+			margin-top: 12px;
+			margin-bottom: 6px;
+			font-size: 20px;
+			font-weight: bold;
+			text-indent: 0;
+		}
+
+		.product-category,
+		.product-price {
+			margin-bottom: 12px;
+			text-indent: 0;
+		}
+
+		.product-price {
+			color: #8dbfff;
+			font-size: 18px;
+			font-weight: bold;
+		}
+
+		@media (max-width: 900px) {
+			#catalogue {
+				width: 90%;
+			}
+
+			.catalogue-product-grid {
+				grid-template-columns: 1fr 1fr;
+			}
+		}
+
+		@media (max-width: 600px) {
+			.catalogue-product-grid {
+				grid-template-columns: 1fr;
+			}
+
+			.category-navigation {
+				flex-wrap: wrap;
+			}
+		}
+	</style>
+
+</head>
+
+<body>
+
+	<nav>
+		<img src="GeekGamesWebsite/Images/Geek_Games_Logo.svg" alt="Geek Games logo">
+
+		<ul>
+			<a href="#"><li>About Us</li></a>
+			<a href="Catalogue.html"><li>Catalogue</li></a>
+			<a href="index.html"><li>Home</li></a>
+		</ul>
+	</nav>
+
+	<main id="catalogue">
+		<div class="catalogue-heading">
+			<h1>Catalogue</h1>
+			<p>Browse a selection of games and hobby items available at Geek Games.</p>
+		</div>
+
+		<div class="category-navigation" aria-label="Catalogue categories">
+			<a class="category-button active" href="#">All</a>
+			<a class="category-button" href="#">Board Games</a>
+			<a class="category-button" href="#">Card Games</a>
+			<a class="category-button" href="#">Miniatures</a>
+		</div>
+
+		<div class="catalogue-product-grid">
+			<div class="catalogue-product-card">
+				<img class="product-image" src="GeekGamesWebsite/Images/CoverImage.png" alt="Board game">
+				<h2 class="product-name">Board Game</h2>
+				<p class="product-category">Category: Board Games</p>
+				<p class="product-price">$39.99</p>
+			</div>
+
+			<div class="catalogue-product-card">
+				<img class="product-image" src="GeekGamesWebsite/Images/CoverImage.png" alt="Card game">
+				<h2 class="product-name">Card Game</h2>
+				<p class="product-category">Category: Card Games</p>
+				<p class="product-price">$24.99</p>
+			</div>
+
+			<div class="catalogue-product-card">
+				<img class="product-image" src="GeekGamesWebsite/Images/CoverImage.png" alt="Miniature set">
+				<h2 class="product-name">Miniature Set</h2>
+				<p class="product-category">Category: Miniatures</p>
+				<p class="product-price">$18.99</p>
+			</div>
+
+			<div class="catalogue-product-card">
+				<img class="product-image" src="GeekGamesWebsite/Images/CoverImage.png" alt="Strategy game">
+				<h2 class="product-name">Strategy Game</h2>
+				<p class="product-category">Category: Board Games</p>
+				<p class="product-price">$49.99</p>
+			</div>
+
+			<div class="catalogue-product-card">
+				<img class="product-image" src="GeekGamesWebsite/Images/CoverImage.png" alt="Deck expansion">
+				<h2 class="product-name">Deck Expansion</h2>
+				<p class="product-category">Category: Card Games</p>
+				<p class="product-price">$14.99</p>
+			</div>
+
+			<div class="catalogue-product-card">
+				<img class="product-image" src="GeekGamesWebsite/Images/CoverImage.png" alt="Paint set">
+				<h2 class="product-name">Paint Set</h2>
+				<p class="product-category">Category: Miniatures</p>
+				<p class="product-price">$29.99</p>
+			</div>
+		</div>
+	</main>
+
+</body>
+
+</html>
