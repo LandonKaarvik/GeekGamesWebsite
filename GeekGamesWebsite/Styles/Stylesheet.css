@@ -45,6 +45,9 @@ iframe {
 	
 }
 
+/*Fonts*/
+<link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+
 @font-face {
 	font-family: myFont;
 	src: url("../Fonts/Heavitas.ttf");
