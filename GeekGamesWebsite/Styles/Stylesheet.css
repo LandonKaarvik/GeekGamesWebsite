@@ -148,6 +148,17 @@ nav li:hover {
 	}
 }
 
+/*Allows the mobile image to reference the header image*/
+#header-section {
+	background-color: rgba(0,0,0,0);
+	border-radius: 0px;
+	position: relative;
+	
+	width: 100%;
+	margin-top: 0px;
+	padding: 0px;
+}
+
 #hero-title {
 	position: absolute;
 	
