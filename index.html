@@ -120,6 +120,8 @@
 	const updated = new Date(document.lastModified).toLocaleDateString();
 	document.getElementById("last-updated").innerHTML = "Website Last Updated: " + updated;
 
+	document.getElementById("featured-image").innerHTML.src = getTodaysItem().image;
+
 </script>
 	
 </body>
