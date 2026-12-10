@@ -138,11 +138,11 @@ nav li:hover {
 		position: absolute;
 		
 		top: 50%;
-		left: 0px;
+		left: 50%;
 		margin: auto;
 
 		background-color: hsla(242, 71%, 8%, .75%);
-		padding: 10px;
+		padding: 0px;
 		border-radius: 10px;
 	}
 }
