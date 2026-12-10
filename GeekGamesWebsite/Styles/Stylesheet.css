@@ -61,12 +61,7 @@ nav {
 	background-color: rgba(7, 6, 35, 0.9);
 }
 
-@media (max-width: 1526px)
-{
-nav img {
-	display: none;
-}
-}
+
 
 
 nav img {
@@ -76,6 +71,13 @@ nav img {
 	transform: translateY(-50%);
 	height: 40px;
 	left: 10px;
+}
+
+@media screen and (max-width: 1526px)
+{
+nav img {
+	display: none;
+}
 }
 
 
