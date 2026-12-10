@@ -73,11 +73,11 @@ nav img {
 	left: 10px;
 }
 
-@media screen and (max-width: 1526px)
-{
-nav img {
-	display: none;
-}
+@media screen and (max-width: 480px)
+	{
+	nav img {
+		display: none;
+	}
 }
 
 
@@ -94,6 +94,13 @@ nav li {
 	text-align: center;
 	line-height: 75px;
 	
+}
+
+@media screen and (max-width: 480px)
+{
+	nav li {
+		width: 100%;
+	}
 }
 
 
