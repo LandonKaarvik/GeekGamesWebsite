@@ -153,7 +153,8 @@ nav li:hover {
 		left: 50%;
 		transform: translate(-50%, -50%);
 
-		border: 10px solid black;
+		background-color: black;
+		border-radius: 10px;
 
 		z-index: 10;
 	}
