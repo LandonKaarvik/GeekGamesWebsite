@@ -136,12 +136,12 @@ nav li:hover {
 	#mobile-icon {
 		display: block;
 		position: absolute;
-		background-color: hsla(242, 71%, 8%, .75);
+		background-color: hsla(242, 71%, 8%, .75%);
 		padding: 10px;
 		border-radius: 10px;
 		
-		top: 50%;
-		left: 50%
+		bottom: 50%;
+		left: 50%;
 
 		translate: transformX(50%);
 		translate: transformY(50%);
@@ -166,6 +166,13 @@ nav li:hover {
 	font-weight: bold;
 	text-shadow: -5px 5px 10px black; 
 	transform: translateY(-50%);
+}
+
+@media screen and (max-width: 480px)
+{
+	#hero-title {
+		text-align: center;
+	}
 }
 
 #featured-image {
