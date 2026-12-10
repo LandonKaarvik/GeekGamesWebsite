@@ -42,7 +42,7 @@ h1 {
 	font-size: 30px;
 	font-weight: bold;
 	margin-bottom: 20px;
-	text-indent: 10px;
+	margin-left: 10px;
 }
 
 h2, p {
@@ -227,6 +227,13 @@ div::after {
 	background-color:red;
 	border-radius: 5px;
 	padding: 10px;
+}
+
+@media screen and (max-width: 530px)
+{
+	#timer {
+		display: none;
+	}
 }
 	
 
