@@ -120,19 +120,9 @@
 	const updated = new Date(document.lastModified).toLocaleDateString();
 	document.getElementById("last-updated").innerHTML = "Website Last Updated: " + updated;
 
-	let todaysItem = getTodaysItem()
-	document.getElementById("featured-image").src = todaysItem.image;
-
-
-	/*Test*/
-	document.addEventListener("DOMContentLoaded", () => {
-  const imgElement = document.getElementById("featured-image");
-  const todaysItem = getTodaysItem();
-  
-  if (imgElement && todaysItem?.image) {
-    imgElement.src = todaysItem.image;
-  }
-});
+	let element = document.getElementById("featured-image");
+	let todaysItem = getTodaysItem();
+	element.src = todaysItem.image;
 
 </script>
 	
