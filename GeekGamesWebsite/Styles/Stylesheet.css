@@ -78,7 +78,7 @@ nav img {
 	left: 10px;
 }
 
-@media screen and (max-width: 480px)
+@media screen and (max-width: 530px)
 	{
 	nav img {
 		display: none;
@@ -101,7 +101,7 @@ nav li {
 	
 }
 
-@media screen and (max-width: 480px)
+@media screen and (max-width: 530px)
 {
 	nav ul {
 		width: 100%;
@@ -150,7 +150,7 @@ nav li:hover {
 	display: none;
 }
 
-@media screen and (max-width: 480px)
+@media screen and (max-width: 530px)
 {
 	#mobile-icon {
 		display: block;
@@ -176,7 +176,7 @@ nav li:hover {
 	transform: translateY(-50%);
 }
 
-@media screen and (max-width: 480px)
+@media screen and (max-width: 530px)
 {
 	#hero-title {
 		width: 100%;
