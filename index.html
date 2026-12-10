@@ -123,6 +123,17 @@
 	let todaysItem = getTodaysItem()
 	document.getElementById("featured-image").src = todaysItem.image;
 
+
+	/*Test*/
+	document.addEventListener("DOMContentLoaded", () => {
+  const imgElement = document.getElementById("featured-image");
+  const todaysItem = getTodaysItem();
+  
+  if (imgElement && todaysItem?.image) {
+    imgElement.src = todaysItem.image;
+  }
+});
+
 </script>
 	
 </body>
