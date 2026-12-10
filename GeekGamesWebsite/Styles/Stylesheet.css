@@ -10,6 +10,9 @@ body {
 	background-repeat: no-repeat;
 	background-size: 100%;
 	background-position: bottom;
+
+	background-color: rgb(28,28,28);
+	color: #f0f0f0;
 }
 
 div {
@@ -23,9 +26,15 @@ div {
 	padding: 10px;
 }
 
-body {
-	background-color: rgb(28,28,28);
-	color: #f0f0f0;
+h1 {
+	font-size: 30px;
+	font-weight: bold;
+	margin-bottom: 20px;
+	text-indent: 10px;
+}
+
+h2, p {
+		text-indent: 10px;
 }
 
 iframe {
@@ -41,9 +50,6 @@ iframe {
 	font-family: myFont;
 	src: url("../Fonts/Heavitas.ttf");
 }
-
-
-
 
 /*Navigation Bar*/
 
@@ -93,15 +99,19 @@ nav li:hover {
 	background-image: linear-gradient(to bottom, rgba(0, 91, 196, 1), rgba(0, 91, 196, 0));
 }
 
-/*Body*/
+/*Footer*/
 
-h1 {
-	font-size: 30px;
-	font-weight: bold;
-	margin-bottom: 20px;
-	text-indent: 10px;
+footer {
+	background-color: black;
+	width: auto;
+	padding: 10px;
+	height: 50px;
+	line-height: 20px;
+	margin-top: 50px;
 }
 
-h2, p {
-		text-indent: 10px;
-	}
+footer a {
+	line-height:50px;
+	color: white;
+	text-decoration: none;
+}
