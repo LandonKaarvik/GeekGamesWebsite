@@ -14,6 +14,8 @@
 	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Reset.css">
 	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Stylesheet.css">
 
+	<script src="GeekGamesWebsite/Scripts/Scripts/Products.js"></script>
+
 </head>
 
 <body>
@@ -113,12 +115,17 @@
 		
 		document.getElementById("timer").innerHTML = output;
 	}
-	
+
+	//Adds a reset timer for the featured item
 	updateTime();
 	setInterval(updateTime, 1000);
 
 	const updated = new Date(document.lastModified).toLocaleDateString();
 	document.getElementById("last-updated").innerHTML = "Website Last Updated: " + updated;
+
+	//Grabs the featured product
+	let imgElement = getTodaysItem.image;
+	let element = document.getElementById("featured-image").src = imgElement;
 
 </script>
 	
