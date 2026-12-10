@@ -154,6 +154,7 @@ nav li:hover {
 	position: relative;
 	
 	width: 100%;
+	margin: 0px;
 	margin-top: 0px;
 	padding: 0px;
 }
