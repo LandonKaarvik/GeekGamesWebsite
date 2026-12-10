@@ -126,6 +126,18 @@ nav li:hover {
 	object-position: center;
 }
 
+/*Allows the mobile image to reference the header image*/
+#header-section {
+	background-color: rgba(0,0,0,0);
+	border-radius: 0px;
+	position: relative;
+	
+	width: 100%;
+	margin: 0px;
+	margin-top: 0px;
+	padding: 0px;
+}
+
 /*Viewing on mobile displays the logo in a different spot*/
 #mobile-icon {
 	display: none;
@@ -142,21 +154,9 @@ nav li:hover {
 		transform: translate(-50%, -50%);
 
 		background-color: hsla(242, 71%, 8%, .75%);
-		padding: 0px;
+		padding: 10px;
 		border-radius: 10px;
 	}
-}
-
-/*Allows the mobile image to reference the header image*/
-#header-section {
-	background-color: rgba(0,0,0,0);
-	border-radius: 0px;
-	position: relative;
-	
-	width: 100%;
-	margin: 0px;
-	margin-top: 0px;
-	padding: 0px;
 }
 
 #hero-title {
