@@ -230,7 +230,7 @@ div::after {
 	padding: 10px;
 }
 
-@media screen and (max-width: 750px)
+@media screen and (max-width: 850px)
 {
 	#timer {
 		display: none;
