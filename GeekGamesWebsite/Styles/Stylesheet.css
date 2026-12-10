@@ -137,7 +137,7 @@ nav li:hover {
 		display: block;
 		position: absolute;
 		
-		bottom: 50%;
+		top: 50%;
 		left: 50%;
 		translate: transformX(-50%);
 		translate: transformY(-50%);
