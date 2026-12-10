@@ -9,7 +9,7 @@ function Product(image, name, description, cost, category)
 
 
 let ProductList = [];
-ProductList.push(new Product("test", "Name", "Description", "cost", "Category"));
+ProductList.push(new Product("../Images/FamilyPortait.png", "Name", "Description", "cost", "Category"));
 ProductList.push(new Product("../Images/Backdrop.png", "Testing", "Something Somthing..", "$100.00", "Board Games"));
 
 function getTodaysItem()
