@@ -101,6 +101,13 @@ nav li {
 	nav ul {
 		width: 100%;
 	}
+
+	nav li {
+		margin-left: 0px;
+		width: 33.33333333%;
+		
+		font-size: 12px;
+	}
 }
 
 
