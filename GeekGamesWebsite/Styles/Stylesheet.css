@@ -156,6 +156,8 @@ nav li:hover {
 		background-color: hsla(242, 71%, 8%, .75%);
 		padding: 10px;
 		border-radius: 10px;
+
+		z-index: 10;
 	}
 }
 
