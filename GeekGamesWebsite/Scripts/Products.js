@@ -7,6 +7,16 @@ function Product(image, name, description, cost, category)
   this.category = category;
 }
 
+
 let ProductList = [];
 ProductList.push(new Product("test", "Name", "Description", "cost", "Category"));
 ProductList.push(new Product("../Images/Backdrop.png", "Testing", "Something Somthing..", "$100.00", "Board Games"));
+
+function getTodaysItem()
+{
+  const date = new Date();
+
+  let index = (date.getDate() -1) % ProductList.length
+
+  return ProductList[index];
+}
