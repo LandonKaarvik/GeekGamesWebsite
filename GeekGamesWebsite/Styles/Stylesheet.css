@@ -61,19 +61,21 @@ nav {
 	background-color: rgba(7, 6, 35, 0.9);
 }
 
+@media screen and (max-width: 480px)
+{
 nav img {
 	display: none;
 }
+}
 
-@media screen and (min-width: 480px) {
-	nav img {
-		display: block;
-		position: absolute;
-		top: 50%;
-		transform: translateY(-50%);
-		height: 40px;
-		left: 10px;
-	}
+
+nav img {
+	display: block;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	height: 40px;
+	left: 10px;
 }
 
 
