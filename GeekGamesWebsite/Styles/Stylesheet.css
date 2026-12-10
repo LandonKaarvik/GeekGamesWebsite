@@ -1,11 +1,9 @@
 /*Geek Games Stylesheet*/
 
 /*Fonts*/
-.montserrat-<uniquifier> {
-  font-family: "Montserrat", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
+@font-face {
+	font-face: Montserrat;
+	src: url("../Fonts/Montserrat-Bold.ttf");
 }
 
 @font-face {
