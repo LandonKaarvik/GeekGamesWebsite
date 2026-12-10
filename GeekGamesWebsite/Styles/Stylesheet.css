@@ -125,10 +125,6 @@ nav li:hover {
 	object-position: center;
 }
 
-#mobile-icon {
-	display: none;
-}
-
 @media screen and (max-width: 480px)
 {
 	#mobile-icon {
