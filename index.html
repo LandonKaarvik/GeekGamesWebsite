@@ -148,6 +148,7 @@
 <footer>
 
 	<p>Phone: <a href="tel:236-555-1226">236-555-1226</a> Eamil: <a href="mailTo:GeekGames@gmail.com">GeekGames@gmail.com</a></p>
+	<p id="last-updated">Website Last Updated...</p>
 
 </footer>
 
@@ -166,6 +167,10 @@
 	
 	updateTime();
 	setInterval(updateTime, 1000);
+
+	const updated = new Date(document.lastModified);
+	updated = updated.toLocaleDateString();
+	document.getElementById("last-updated").innerHTML = "Website Last Updated: " + updated;
 
 </script>
 	
