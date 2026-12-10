@@ -49,7 +49,7 @@ iframe {
 	src: url("../Fonts/Heavitas.ttf");
 }
 
-/*Navigation Bar*/
+/*--Navigation Bar--*/
 
 nav {
 	position: fixed;
@@ -60,9 +60,6 @@ nav {
 	font-family: myFont;
 	background-color: rgba(7, 6, 35, 0.9);
 }
-
-
-
 
 nav img {
 	display: block;
@@ -120,12 +117,29 @@ nav li:hover {
 	background-image: linear-gradient(to bottom, rgba(0, 91, 196, 1), rgba(0, 91, 196, 0));
 }
 
-/*index.html Stylesheet*/
+/*--index.html Stylesheet--*/
 
 
 #header-image {
+	position: relative;
 	object-fit: cover;
 	object-position: center;
+}
+
+#mobile-icon {
+	display: none;
+}
+
+@media screen and (max-width: 480px)
+{
+	#mobile-icon {
+		display: absolute;
+		top: 50%;
+		left: 50%;
+
+		translate: transformX(50%);
+		translate: transformy(50%);
+	}
 }
 
 #hero-title {
@@ -183,7 +197,7 @@ div::after {
 }
 	
 
-/*Footer*/
+/*--Footer--*/
 
 footer {
 	background-color: black;
