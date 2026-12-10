@@ -168,8 +168,7 @@
 	updateTime();
 	setInterval(updateTime, 1000);
 
-	const updated = new Date(document.lastModified);
-	updated = updated.toLocaleDateString();
+	const updated = new Date(document.lastModified).toLocaleDateString();
 	document.getElementById("last-updated").innerHTML = "Website Last Updated: " + updated;
 
 </script>
