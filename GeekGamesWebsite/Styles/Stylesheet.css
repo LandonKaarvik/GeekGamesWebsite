@@ -133,7 +133,7 @@ nav li:hover {
 {
 	#mobile-icon {
 		display: absolute;
-		bottom: 50%;
+		transform: translateY(-50%);
 	}
 }
 
