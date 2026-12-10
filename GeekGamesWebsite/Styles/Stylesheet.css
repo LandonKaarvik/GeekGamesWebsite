@@ -1,5 +1,18 @@
 /*Geek Games Stylesheet*/
 
+/*Fonts*/
+.montserrat-<uniquifier> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+@font-face {
+	font-family: myFont;
+	src: url("../Fonts/Heavitas.ttf");
+}
+
 body {
 	margin: 0;
 	padding: 0;
@@ -43,14 +56,6 @@ iframe {
 	width: 100%;
 	box-sizing: border-box;
 	
-}
-
-/*Fonts*/
-<link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
-
-@font-face {
-	font-family: myFont;
-	src: url("../Fonts/Heavitas.ttf");
 }
 
 /*--Navigation Bar--*/
