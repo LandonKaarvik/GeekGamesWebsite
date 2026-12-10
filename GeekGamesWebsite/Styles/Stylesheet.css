@@ -62,13 +62,15 @@ nav {
 }
 
 
-nav img {
-	display: block;
-	position: absolute;
-	top: 50%;
-	transform: translateY(-50%);
-	height: 40px;
-	left: 10px;
+@media screen and (min-width: 480) {
+	nav img {
+		display: block;
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		height: 40px;
+		left: 10px;
+	}
 }
 
 
