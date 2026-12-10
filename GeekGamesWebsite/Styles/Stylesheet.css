@@ -321,6 +321,11 @@ footer a {
 	text-indent: 0;
 }
 
+.product-description {
+	margin-bottom: 12px;
+	text-indent: 0;
+}
+
 .product-category,
 .product-price {
 	margin-bottom: 12px;
