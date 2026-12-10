@@ -120,6 +120,69 @@ nav li:hover {
 	background-image: linear-gradient(to bottom, rgba(0, 91, 196, 1), rgba(0, 91, 196, 0));
 }
 
+/*index.html Stylesheet*/
+
+
+#header-image {
+	object-fit: cover;
+	object-position: center;
+}
+
+#hero-title {
+	position: absolute;
+	
+	font-size: 60px;
+	font-weight: bold;
+	text-shadow: -5px 5px 10px black; 
+	transform: translateY(-50%);
+}
+
+#featured-image {
+	float: left;
+	border-radius: 5px;
+}
+
+div::after {
+	clear: both;
+	content:"";
+	display: table;
+}
+
+.section-image {
+	width: 100%;
+	box-sizing: border-box;
+	border-radius: 0 0 5px 5px;
+}
+
+.section-header {
+	background-color: black;
+	border-radius: 0px 5px 5px 0px;
+	background-color: rgb(17, 16, 45);
+	border-left: 2.5px solid white;
+	width: auto;
+	margin: 25px 25px 0px 25px;
+}
+
+.section-header .section-icon {
+	display: block;
+	float: left;
+	width: 75px;
+	height: 75px;
+
+}
+
+#timer {
+	position: absolute;
+	top: 25px;
+	right: 25px;
+	
+	text-indent: 0px;
+	background-color:red;
+	border-radius: 5px;
+	padding: 10px;
+}
+	
+
 /*Footer*/
 
 footer {
