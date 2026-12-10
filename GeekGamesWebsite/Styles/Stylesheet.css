@@ -137,8 +137,8 @@ nav li:hover {
 		display: block;
 		position: absolute;
 		
-		top: 50%;
-		left: 50%;
+		top: 0px;
+		left: 0px;
 		translate: transformX(-50%);
 
 		background-color: hsla(242, 71%, 8%, .75%);
