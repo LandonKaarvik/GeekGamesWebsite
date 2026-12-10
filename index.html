@@ -53,8 +53,8 @@
 	<img src="GeekGamesWebsite/Images/CoverImage.png" alt="GeekGames Logo" height="150px" width="150px" id="featured-image">
 	
 	<p id="timer">Timer</p>
-	<h1>Featrued Item</h1>
-	<p>Add Timer Here test</p>
+	<h1 id="featured-name">Featured Item</h1>
+	<p id="featured-description">Featured Item Description..</p>
 
 </div>
 
@@ -126,7 +126,9 @@
 	//Grabs the featured product
 	let item = getTodaysItem();
 	document.getElementById("featured-image").src = item.image;
-
+	document.getElementById("featured-name").innerHTML = item.name;
+	document.getElementById("featured-description").innerHTML = item.description;
+	
 </script>
 	
 </body>
