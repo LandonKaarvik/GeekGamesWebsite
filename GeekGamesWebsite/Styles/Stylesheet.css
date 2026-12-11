@@ -221,8 +221,8 @@ div::after {
 
 #timer {
 	position: absolute;
-	top: 25px;
-	right: 25px;
+	top: 10px;
+	right: 10px;
 	
 	text-indent: 0px;
 	background-color:red;
