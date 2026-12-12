@@ -23,12 +23,8 @@ function getTodaysItem()
   return ProductList[index];
 }
 
-//const catalogueGrid = document.querySelector(".catalogue-product-grid");
+const catalogueGrid = document.querySelector(".catalogue-product-grid");
 
-//function refresh("All")
-//{
-
-  
 if (catalogueGrid) {
   ProductList.forEach(function (product) {
     const card = document.createElement("article");
