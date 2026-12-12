@@ -11,6 +11,7 @@
 	src: url("../Fonts/Heavitas.ttf");
 }
 
+/*Element Styles*/
 body {
 	margin: 0;
 	padding: 0;
@@ -54,6 +55,38 @@ iframe {
 	width: 100%;
 	box-sizing: border-box;
 	
+}
+
+button {
+	width: 100%;
+	height: 30px;
+	background-color: rgb(17, 16, 45);
+	color: white;
+	border: 1px solid white;
+	border-radius: 10px;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 15px;
+	margin-top:10px;
+}
+
+button:hover {
+	text-decoration: underline;
+	background-color: white;
+	color: black;
+	cursor: pointer;
+	box-shadow: 5px 5px red, -5px -5px blue;
+}
+
+button:active {
+	text-decoration: underline;
+}
+
+button:visited {
+	background-color: HSLA(255, 100%, 10%, 1);
+}
+
+button:focus {
 }
 
 /*--Navigation Bar--*/
@@ -203,7 +236,6 @@ div::after {
 }
 
 .section-header {
-	background-color: black;
 	border-radius: 0px 5px 5px 0px;
 	background-color: rgb(17, 16, 45);
 	border-left: 2.5px solid white;
@@ -241,18 +273,42 @@ div::after {
 /*--Footer--*/
 
 footer {
-	background-color: black;
+	background-color: HSLA(255, 100%, 10%, 1);
+	position: relative;
 	width: auto;
 	padding: 10px;
+	padding-top: 25px;
 	height: 50px;
 	line-height: 20px;
 	margin-top: 50px;
 }
 
 footer a {
-	line-height:50px;
 	color: white;
 	text-decoration: none;
+}
+
+.footer-left {
+	float: left;
+}
+
+#last-updated {
+	float: right;
+}
+
+footer::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+footer img {
+	width: 50px;
+	position: absolute;
+	left: 50%;
+	transform: translate(-50%);
+	bottom: 25px;
+	opacity: 50%;
 }
 
 /*--Catalogue.html Stylesheet--*/
