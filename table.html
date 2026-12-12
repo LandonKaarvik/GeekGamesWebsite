@@ -1,0 +1,122 @@
+<!doctype html>
+
+<!-- Geek Games Room Booking Table Page -->
+
+<html>
+<head>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<title>Room Booking Table | Geek Games</title>
+	<link rel="icon" type="image/png" href="GeekGamesWebsite/Images/Geek_Games_Logo.svg">
+	
+	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Reset.css">
+	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Stylesheet.css">
+
+	<script src="GeekGamesWebsite/Scripts/Products.js"></script>
+<style>
+	table, th, td {
+	border: solid white 2px;
+	border-collapse: collapse;
+	padding: 4px;
+	}
+</style>
+<script src="form-submit.js"></script>
+</head>
+<body>
+
+<!--Navigation-->
+<nav>
+
+	<img src="GeekGamesWebsite/Images/Geek_Games_Logo.svg">
+	
+	<ul>
+		<a href="about_us"><li>About Us</li></a>
+		<a href="Catalogue.html"><li>Catalogue</li></a>
+		<a href="index.html"><li>Home</li></a>
+	</ul>
+	
+</nav><br><br><br><br><br>
+
+<div>
+	
+	<h1>Next Week Room Booking Schedule</h1>
+	
+	<table>
+		
+		<tr>
+			<th>Time</th>
+			<th>Monday</th>
+			<th>Tuesday</th>
+			<th>Wednesday</th>
+			<th>Thursday</th>
+			<th>Friday</th>
+		</tr>
+		
+		<tr>
+			<td>8:30 AM - 11:30 AM</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		
+		<tr>
+			<td>11:30 AM - 1:00 PM</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		
+		<tr>
+			<td>1:00 PM - 4:00 PM</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		
+	</table><br><br>
+	
+	<video width="320" controls>
+		<source src="GeekGamesWebsite/Videos/movie.mp4" type="video/mp4">
+		Your browser does not support the video tag.
+	</video>
+</div>
+
+<div>	
+	<form id="booking-form" action="" method="post">
+		
+		<h1>Room Booking/Contact Form</h1>
+		
+		<label for="name">Name: </label>
+		<input type="text" id="name" name="name"><br><br>
+		
+		<label for="email">Email: </label>
+		<input type="email" id="email" name="email"><br><br>
+		
+		<label for="phone">Phone Number: </label>
+		<input type="tel" id="phone" name="phone"><br><br>
+		
+		<label for="date">Date: </label>
+		<select id="date" name="date">
+			
+			<option value="Monday">Monday</option>
+			<option value="Tuesday">Tuesday</option>
+			<option value="Wednesday">Wednesday</option>
+			<option value="Thursday">Thursday</option>
+			<option value="Friday">Friday</option>
+			
+		</select><br><br>
+		
+		<input type="submit" value="Submit">
+		
+	</form>
+</div>
+	
+</body>
+</html>
