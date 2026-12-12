@@ -111,6 +111,22 @@
 		
 	</form>
 </div>
+
+<!--Footer-->
+<footer>
 	
+	<p class="footer-left">Phone: <a href="tel:236-555-1226">236-555-1226&nbsp</a> Email: <a href="mailTo:GeekGames&#64gmail.com">GeekGames@gmail.com</a></p>
+	<p id="last-updated">Website Last Updated...</p>
+	<img src="GeekGamesWebsite/Images/Geek_Games_Logo.svg">
+	
+</footer>
+
+<script>
+	
+	const updated = new Date(document.lastModified).toLocaleDateString();
+	document.getElementById("last-updated").innerHTML = "Website Last Updated: " + updated;
+
+</script>
+
 </body>
 </html>
