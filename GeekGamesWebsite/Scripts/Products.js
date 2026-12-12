@@ -11,7 +11,7 @@ function Product(image, name, description, cost, category)
 let ProductList = [];
 ProductList.push(new Product("GeekGamesWebsite/Images/Product-Images/Yikezee's.jpeg", "Yikezee's", "Roll it to the limit for the ultimate win in the Yikezee's game! In this easy to learn game of strategy and luck", "$16.99", "Card-Game"));
 ProductList.push(new Product("GeekGamesWebsite/Images/Product-Images/Poops_And_Ladders.jpeg", "Poops and Ladders", "The fun game for the whole family. First to the top wins it all", "$10.99", "Board Games"));
-ProductList.push(new Product("GeekGamesWebsite/Images/Product-Images/Tree_Trunk.jpeg", "Tree Trunk", "Find adventure in a marvelous asymmetric game. Root is a game of woodland might and right. Stalk the woods as one of the Vagabonds, seize the initiative with the Eyrie birds of prey, rule over your subjects as the Marquise de Cat, or command the Woodland Alliance to create a new order.", "$69.99", "Board Games"));
+ProductList.push(new Product("GeekGamesWebsite/Images/Product-Images/Tree_Trunk.jpeg", "Tree Trunk", "Find adventure in a marvelous asymmetric game. Tree Trunk is a game of woodland conquest and morality. Stalk the woods as one of the loners, seize the initiative with the pompous birds of prey, rule over your subjects as the cat army, or command the rebellion to create a new order.", "$69.99", "Board Games"));
 ProductList.push(new Product("GeekGamesWebsite/Images/Product-Images/Red_Truck.jpeg", "Model Red Truck", "Bring nostalgic holiday charm into your home with this meticulously crafted vintage red pickup truck miniature.", "$21.99", "Miniatures"));
 
 function getTodaysItem()
