@@ -23,10 +23,14 @@ function getTodaysItem()
   return ProductList[index];
 }
 
-const catalogueGrid = document.querySelector(".catalogue-product-grid");
+//const catalogueGrid = document.querySelector(".catalogue-product-grid");
 
-if (catalogueGrid) {
-  ProductList.forEach(function (product) {
+//function refresh("All")
+//{
+
+  
+
+ProductList.forEach(function (product) {
     const card = document.createElement("article");
     card.className = "catalogue-product-card";
 
@@ -57,5 +61,5 @@ if (catalogueGrid) {
     card.appendChild(price);
 
     catalogueGrid.appendChild(card);
-  });
+  };
 }
