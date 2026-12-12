@@ -413,3 +413,11 @@ footer img {
 		flex-wrap: wrap;
 	}
 }
+
+/*Table Stylesheet*/
+
+table, th, td {
+	border: solid white 2px;
+	border-collapse: collapse;
+	padding: 4px;
+}
