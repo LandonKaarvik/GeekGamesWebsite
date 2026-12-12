@@ -57,6 +57,14 @@ iframe {
 	
 }
 
+.info {
+	margin-top: 10px;
+	font-size: 12px;
+	width: 100%;
+	text-align: center;
+	color: grey;
+}
+
 button {
 	width: 100%;
 	height: 30px;
@@ -213,6 +221,7 @@ nav li:hover {
 {
 	#hero-title {
 		width: 100%;
+		font-size: 50px;
 		text-align: center;
 	}
 }
@@ -283,6 +292,8 @@ footer {
 	margin-top: 50px;
 }
 
+
+
 footer a {
 	color: white;
 	text-decoration: none;
@@ -309,6 +320,22 @@ footer img {
 	transform: translate(-50%);
 	bottom: 25px;
 	opacity: 50%;
+}
+
+@media screen and (max-width: 890px)
+{
+	.footer-left {
+		margin:auto;
+	}
+	
+	#last-updated {
+		clear:left;
+		float: left;
+	}
+	
+	footer img {
+		display: none;
+	}
 }
 
 /*--Catalogue.html Stylesheet--*/
