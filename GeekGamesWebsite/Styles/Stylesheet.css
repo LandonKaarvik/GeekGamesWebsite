@@ -38,6 +38,10 @@ div {
 	padding: 10px;
 }
 
+img {
+	position: relative;
+}
+
 h1 {
 	font-family: "Montserrat";
 	font-size: 30px;
@@ -94,7 +98,11 @@ button:visited {
 	background-color: HSLA(255, 100%, 10%, 1);
 }
 
-button:focus {
+.AiDisclaimer {
+	position: absolute;
+	color: grey;
+	right: 10px;
+	bottom: 10px;
 }
 
 /*--Navigation Bar--*/
@@ -134,10 +142,10 @@ nav li {
 	width: 150px;
 	height: 75px;
 	
-	
 	color: white;
 	font-size: 20px;
 	text-align: center;
+	text-decoration: underline;
 	line-height: 75px;
 	
 }
@@ -242,6 +250,7 @@ div::after {
 	width: 100%;
 	box-sizing: border-box;
 	border-radius: 0 0 5px 5px;
+	position: relative;
 }
 
 .section-header {
