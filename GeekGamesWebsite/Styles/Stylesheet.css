@@ -119,7 +119,7 @@ nav img {
 	left: 10px;
 }
 
-@media screen and (max-width: 530px)
+@media screen and (max-width: 680px)
 	{
 	nav img {
 		display: none;
@@ -191,7 +191,7 @@ nav li:hover {
 	display: none;
 }
 
-@media screen and (max-width: 530px)
+@media screen and (max-width: 680px)
 {
 	#mobile-icon {
 		display: block;
