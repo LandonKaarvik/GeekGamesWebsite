@@ -31,35 +31,35 @@ function getTodaysItem()
   
 if (catalogueGrid) {
   ProductList.forEach(function (product) {
-      const card = document.createElement("article");
-      card.className = "catalogue-product-card";
-  
-      const image = document.createElement("img");
-      image.className = "product-image";
-      image.src = product.image;
-      image.alt = product.name;
-      card.appendChild(image);
-  
-      const name = document.createElement("h2");
-      name.className = "product-name";
-      name.textContent = product.name;
-      card.appendChild(name);
-  
-      const description = document.createElement("p");
-      description.className = "product-description";
-      description.textContent = product.description;
-      card.appendChild(description);
-  
-      const category = document.createElement("p");
-      category.className = "product-category";
-      category.textContent = "Category: " + product.category.replace(/-/g, " ");
-      card.appendChild(category);
-  
-      const price = document.createElement("p");
-      price.className = "product-price";
-      price.textContent = product.cost;
-      card.appendChild(price);
-  
-      catalogueGrid.appendChild(card);
+    const card = document.createElement("article");
+    card.className = "catalogue-product-card";
+
+    const image = document.createElement("img");
+    image.className = "product-image";
+    image.src = product.image;
+    image.alt = product.name;
+    card.appendChild(image);
+
+    const name = document.createElement("h2");
+    name.className = "product-name";
+    name.textContent = product.name;
+    card.appendChild(name);
+
+    const description = document.createElement("p");
+    description.className = "product-description";
+    description.textContent = product.description;
+    card.appendChild(description);
+
+    const category = document.createElement("p");
+    category.className = "product-category";
+    category.textContent = "Category: " + product.category.replace(/-/g, " ");
+    card.appendChild(category);
+
+    const price = document.createElement("p");
+    price.className = "product-price";
+    price.textContent = product.cost;
+    card.appendChild(price);
+
+    catalogueGrid.appendChild(card);
   });
 }
