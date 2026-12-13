@@ -451,10 +451,11 @@ footer img {
 }
 
 #sale {
-	transform:rotate(90deg);
+	transform:rotate(35deg);
 	width: 125px;
 	position: absolute;
 	right: 10px;
+	bottom: 50px;
 	opacity: 80%;
 }
 
