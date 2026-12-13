@@ -29,6 +29,7 @@ if (catalogueGrid) {
   ProductList.forEach(function (product) {
     const card = document.createElement("article");
     card.className = "catalogue-product-card";
+    card.dataset.category = product.category.replace(/-/g, " ").toLowerCase();
 
     const image = document.createElement("img");
     image.className = "product-image";
@@ -57,5 +58,22 @@ if (catalogueGrid) {
     card.appendChild(price);
 
     catalogueGrid.appendChild(card);
+  });
+
+  const categoryButtons = document.querySelectorAll(".category-button");
+  categoryButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      const selectedCategory = button.dataset.category;
+
+      catalogueGrid.querySelectorAll(".catalogue-product-card").forEach(function (card) {
+        card.hidden = selectedCategory !== "all" && card.dataset.category.toLowerCase() !== selectedCategory;
+      });
+
+      categoryButtons.forEach(function (categoryButton) {
+        const isActive = categoryButton === button;
+        categoryButton.classList.toggle("active", isActive);
+        categoryButton.setAttribute("aria-pressed", String(isActive));
+      });
+    });
   });
 }

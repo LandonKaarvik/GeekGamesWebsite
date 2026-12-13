@@ -372,12 +372,16 @@ footer img {
 }
 
 .category-button {
+	width: auto;
+	height: auto;
+	margin: 0;
 	padding: 10px 16px;
 	border: 1px solid #005bc4;
 	border-radius: 5px;
 	color: white;
-	text-decoration: none;
 	background-color: #070623;
+	font: inherit;
+	cursor: pointer;
 }
 
 .category-button:hover,
@@ -395,6 +399,10 @@ footer img {
 	width: 100%;
 	margin: 0;
 	box-sizing: border-box;
+}
+
+.catalogue-product-card[hidden] {
+	display: none;
 }
 
 .product-image {
@@ -465,6 +473,65 @@ table, th, td {
 	border: solid white 2px;
 	border-collapse: collapse;
 	padding: 4px;
+}
+
+#booking-schedule {
+	overflow-x: auto;
+}
+
+#booking-schedule table {
+	width: 100%;
+	min-width: 650px;
+	table-layout: fixed;
+}
+
+#booking-schedule caption {
+	padding: 10px;
+	text-align: left;
+}
+
+#booking-schedule td {
+	vertical-align: top;
+}
+
+#booking-form-container {
+	margin-bottom: 30px;
+}
+
+#booking-form label {
+	display: inline-block;
+	min-width: 110px;
+}
+
+#booking-form input,
+#booking-form select {
+	box-sizing: border-box;
+	max-width: 100%;
+	padding: 6px;
+}
+
+#booking-form button:disabled {
+	cursor: not-allowed;
+	opacity: 0.6;
+}
+
+.booking-notice,
+.booking-status {
+	margin: 12px 0;
+	text-indent: 0;
+}
+
+.booking-notice {
+	font-size: 14px;
+	color: #ccc;
+}
+
+.booking-cancel {
+	width: auto;
+	height: auto;
+	margin: 8px 0 0;
+	padding: 4px 8px;
+	font-size: 12px;
 }
 
 /*Our Story Stylesheet*/

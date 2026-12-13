@@ -35,11 +35,11 @@
 			<p>Browse a selection of games and hobby items available at Geek Games.</p>
 		</div>
 
-		<div class="category-navigation" aria-label="Catalogue categories">
-			<a class="category-button active" href="#" onclick="refresh()">All</a>
-			<a class="category-button" href="#" onclick="refresh(Board-Games)">Board Games</a>
-			<a class="category-button" href="#" onclick="refresh(Card-Games)">Card Games</a>
-			<a class="category-button" href="#" onclick="refresh(Miniatures)">Miniatures</a>
+		<div class="category-navigation" role="group" aria-label="Filter products by category">
+			<button class="category-button active" type="button" data-category="all" aria-pressed="true">All</button>
+			<button class="category-button" type="button" data-category="board games" aria-pressed="false">Board Games</button>
+			<button class="category-button" type="button" data-category="card game" aria-pressed="false">Card Games</button>
+			<button class="category-button" type="button" data-category="miniatures" aria-pressed="false">Miniatures</button>
 		</div>
 
 		<div class="catalogue-product-grid">

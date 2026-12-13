@@ -12,7 +12,8 @@
 	
 	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Reset.css">
 	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Stylesheet.css">
-		
+	<script src="GeekGamesWebsite/Scripts/Bookings.js" defer></script>
+
 </head>
 <body>
 
@@ -30,78 +31,87 @@
 	
 </nav><br><br><br><br><br>
 
-<div>
+<div id="booking-schedule">
 	
 	<h1>Next Week Room Booking Schedule</h1>
 	
 	<table>
-		
-		<tr>
-			<th>Time</th>
-			<th>Monday</th>
-			<th>Tuesday</th>
-			<th>Wednesday</th>
-			<th>Thursday</th>
-			<th>Friday</th>
-		</tr>
-		
-		<tr>
-			<td>8:30 AM - 11:30 AM</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		
-		<tr>
-			<td>11:30 AM - 1:00 PM</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		
-		<tr>
-			<td>1:00 PM - 4:00 PM</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		
+		<caption>Available room booking times for next week</caption>
+		<thead>
+			<tr>
+				<th scope="col">Time</th>
+				<th scope="col">Monday</th>
+				<th scope="col">Tuesday</th>
+				<th scope="col">Wednesday</th>
+				<th scope="col">Thursday</th>
+				<th scope="col">Friday</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<th scope="row">8:30 AM - 11:30 AM</th>
+				<td data-day="Monday" data-slot="morning"></td>
+				<td data-day="Tuesday" data-slot="morning"></td>
+				<td data-day="Wednesday" data-slot="morning"></td>
+				<td data-day="Thursday" data-slot="morning"></td>
+				<td data-day="Friday" data-slot="morning"></td>
+			</tr>
+			<tr>
+				<th scope="row">11:30 AM - 1:00 PM</th>
+				<td data-day="Monday" data-slot="midday"></td>
+				<td data-day="Tuesday" data-slot="midday"></td>
+				<td data-day="Wednesday" data-slot="midday"></td>
+				<td data-day="Thursday" data-slot="midday"></td>
+				<td data-day="Friday" data-slot="midday"></td>
+			</tr>
+			<tr>
+				<th scope="row">1:00 PM - 4:00 PM</th>
+				<td data-day="Monday" data-slot="afternoon"></td>
+				<td data-day="Tuesday" data-slot="afternoon"></td>
+				<td data-day="Wednesday" data-slot="afternoon"></td>
+				<td data-day="Thursday" data-slot="afternoon"></td>
+				<td data-day="Friday" data-slot="afternoon"></td>
+			</tr>
+		</tbody>
 	</table><br><br>
 	
 </div>
 
-<div>	
-	<form id="booking-form" action="" method="post">
+<div id="booking-form-container">
+	<form id="booking-form">
 		
 		<h1>Room Booking/Contact Form</h1>
 		
 		<label for="name">Name: </label>
-		<input type="text" id="name" name="name"><br><br>
+		<input type="text" id="name" name="name" autocomplete="name" required><br><br>
 		
 		<label for="email">Email: </label>
-		<input type="email" id="email" name="email"><br><br>
+		<input type="email" id="email" name="email" autocomplete="email" required><br><br>
 		
 		<label for="phone">Phone Number: </label>
-		<input type="tel" id="phone" name="phone"><br><br>
+		<input type="tel" id="phone" name="phone" autocomplete="tel" required><br><br>
 		
-		<label for="date">Date: </label>
-		<select id="date" name="date">
-			
+		<label for="day">Day: </label>
+		<select id="day" name="day" required>
+			<option value="" selected disabled>Choose a day</option>
 			<option value="Monday">Monday</option>
 			<option value="Tuesday">Tuesday</option>
 			<option value="Wednesday">Wednesday</option>
 			<option value="Thursday">Thursday</option>
 			<option value="Friday">Friday</option>
-			
 		</select><br><br>
 		
-		<input type="submit" value="Submit">
+		<label for="time-slot">Time: </label>
+		<select id="time-slot" name="time-slot" required>
+			<option value="" selected disabled>Choose a time</option>
+			<option value="morning">8:30 AM - 11:30 AM</option>
+			<option value="midday">11:30 AM - 1:00 PM</option>
+			<option value="afternoon">1:00 PM - 4:00 PM</option>
+		</select><br><br>
+
+		<p class="booking-notice">Bookings and contact details are saved only in this browser. They are not sent to the shop or shared with other visitors.</p>
+		<p id="booking-status" class="booking-status" role="status" aria-live="polite">Select a day and time to check availability.</p>
+		<button id="booking-submit" type="submit">Book this time</button>
 		
 	</form>
 </div>
