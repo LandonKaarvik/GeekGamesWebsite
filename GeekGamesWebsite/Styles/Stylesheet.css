@@ -157,6 +157,13 @@ nav img {
 	}
 }
 
+nav a,
+nav a:visited
+nav a :active {
+	color: white;
+	text-decoration: none;
+}
+
 /*Top Links*/
 nav li {
 	display: block;
@@ -479,6 +486,20 @@ footer img {
 	.category-navigation {
 		flex-wrap: wrap;
 	}
+}
+
+.catalogue-product-grid p:first-of-type {
+	border: 2px solid white;
+	border-radius: 5px;
+	padding: 10px;
+	background-color: rgb(17, 16, 45);
+}
+
+.catalogue-product-grid p:last-of-type {
+	border-radius: 5px;
+	padding: 10px;
+	background-color: rgb(17, 16, 45);
+	text-decoration: underline;
 }
 
 #sale {
