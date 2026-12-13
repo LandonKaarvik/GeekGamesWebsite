@@ -32,36 +32,41 @@ if (catalogueGrid) {
     card.className = "catalogue-product-card";
     card.dataset.category = product.category.replace(/-/g, " ").toLowerCase();
 
-    const link = document.createElement("a");
-    link.className = "product-link";
-    link.href = product.page;
-    card.appendChild(link);
+    const imageLink = document.createElement("a");
+    imageLink.className = "product-image-link";
+    imageLink.href = product.page;
 
     const image = document.createElement("img");
     image.className = "product-image";
     image.src = product.image;
     image.alt = product.name;
-    link.appendChild(image);
+    imageLink.appendChild(image);
+    card.appendChild(imageLink);
+
+    const nameLink = document.createElement("a");
+    nameLink.className = "product-name-link";
+    nameLink.href = product.page;
 
     const name = document.createElement("h2");
     name.className = "product-name";
     name.textContent = product.name;
-    link.appendChild(name);
+    nameLink.appendChild(name);
+    card.appendChild(nameLink);
 
     const description = document.createElement("p");
     description.className = "product-description";
     description.textContent = product.description;
-    link.appendChild(description);
+    card.appendChild(description);
 
     const category = document.createElement("p");
     category.className = "product-category";
     category.textContent = "Category: " + product.category.replace(/-/g, " ");
-    link.appendChild(category);
+    card.appendChild(category);
 
     const price = document.createElement("p");
     price.className = "product-price";
     price.textContent = product.cost;
-    link.appendChild(price);
+    card.appendChild(price);
 
     catalogueGrid.appendChild(card);
   });
