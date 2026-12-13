@@ -38,6 +38,12 @@ div {
 	padding: 10px;
 }
 
+div div {
+	background-color: rgb(17, 16, 45);
+	width: 90%;
+	margin-bottom: 50px;
+}
+
 img {
 	position: relative;
 }
@@ -300,6 +306,33 @@ div::after {
 
 }
 
+.comment {
+	width: 750px;
+	position: relative;
+	animation-name: drift;
+	animation-duration: 10s;
+	animation-iteration-count: infinite;
+	animation-direction: alternate-reverse;
+	animation-timing-function: linear;
+}
+
+@keyframes drift {
+	0% {transform: translateX(0px) translateY(0px);}
+	25% {transform: translateX(-5px) translateY(15px) rotate(-10deg);}
+	50% {transform: translateX(30px) translateY(-20px) rotate(5deg);}
+	75% {transform: translateX(-12px) translateY(-7px) rotate(-3deg);}
+}
+
+.comment:nth-child(odd) {
+	clear: both;
+	float: left;
+}
+
+.comment:nth-child(even) {
+	clear: both;
+	float: right;
+}
+
 #timer {
 	position: absolute;
 	top: 10px;
@@ -318,7 +351,6 @@ div::after {
 	}
 }
 	
-
 /*--Footer--*/
 
 footer {
@@ -331,8 +363,6 @@ footer {
 	line-height: 20px;
 	margin-top: 50px;
 }
-
-
 
 footer a {
 	color: white;
