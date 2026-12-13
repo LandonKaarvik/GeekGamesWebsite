@@ -318,7 +318,7 @@ div::after {
 @media screen and (max-width: 875px)
 {
 	.comment {
-		width: 500px;
+		width: 100%;
 	}
 }
 
