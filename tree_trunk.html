@@ -1,0 +1,98 @@
+<!doctype html>
+
+<!--Geek Games Tree Trunk Product Page-->
+
+<html lang="en">
+
+<head>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<title>Tree Trunk | Geek Games</title>
+	<link rel="icon" type="image/png" href="GeekGamesWebsite/Images/Geek_Games_Logo.svg">
+	
+	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Reset.css">
+	<link rel="stylesheet" href="GeekGamesWebsite/Styles/Stylesheet.css">
+
+	<script src="GeekGamesWebsite/Scripts/Products.js"></script>
+
+</head>
+
+<body>
+
+<!--Navigation-->
+<nav>
+
+	<img src="GeekGamesWebsite/Images/Geek_Games_Logo.svg" alt="Geek Games Logo">
+	
+	<ul>
+		<a href="table.html"><li>Booking</li></a>
+		<a href="about_us.html"><li>About Us</li></a>
+		<a href="Catalogue.html"><li>Catalogue</li></a>
+		<a href="index.html"><li>Home</li></a>
+	</ul>
+	
+</nav>
+
+<!--Body-->
+<main id="catalogue">
+	
+	<div class="catalogue-heading">
+	
+		<h1>Tree Trunk</h1>
+		
+		<p>Find adventure in a marvelous asymmetric game. Tree Trunk is a game of woodland conquest and morality. Stalk the woods as one of the loners, seize the initiative with the pompous birds of prey, rule over your subjects as the cat army, or command the rebellion to create a new order.</p>
+		
+		<br>
+		
+		<img alt="Tree Trunk Image" src="GeekGamesWebsite/Images/Product-Images/Tree_Trunk.jpeg" class="section-image"></img>
+		
+	</div>
+
+
+	<div>
+		
+		<h1>Price</h1>
+		<p class="product-price">$69.99</p>
+
+	</div>
+
+	<div>
+
+		<h1>Location</h1>
+		
+		<p>You can find us at 333 Tranquille Rd, Kamloops, BC</p>
+		
+		<br>
+		
+	</div>
+
+	<div>
+		
+		<h1>Want to book a room?</h1>
+		
+		<button type="button" onclick="window.location.href='table.html'">Book a room!</button>
+
+	</div>
+	
+</main>
+
+<!--Footer-->
+<footer>
+
+	<p class="footer-left">Phone: <a href="tel:236-555-1226">236-555-1226&nbsp</a> Email: <a href="mailTo:GeekGames&#64gmail.com">GeekGames@gmail.com</a></p>
+	<p id="last-updated">Website Last Updated...</p>
+	<img src="GeekGamesWebsite/Images/Geek_Games_Logo.svg">
+
+</footer>
+
+<script>
+	
+	const updated = new Date(document.lastModified).toLocaleDateString();
+	document.getElementById("last-updated").innerHTML = "Website Last Updated: " + updated;
+	
+</script>
+	
+</body>
+
+</html>
