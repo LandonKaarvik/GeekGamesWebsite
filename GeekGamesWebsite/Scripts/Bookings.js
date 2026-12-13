@@ -102,6 +102,7 @@ bookingForm.addEventListener("submit", function (event) {
   showSchedule();
   bookingForm.reset();
   bookingStatus.textContent = "Booking saved in this browser.";
+  alert("Thank you for your booking!");
 });
 
 showSchedule();
