@@ -457,3 +457,11 @@ table, th, td {
 	border-collapse: collapse;
 	padding: 4px;
 }
+
+/*Our Story Stylesheet*/
+
+#our-story {
+	background-color: black;
+	background-radius: 10px;
+	font-size: 25px;
+}
