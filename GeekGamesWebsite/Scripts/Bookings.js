@@ -75,12 +75,54 @@ function checkAvailability() {
   }
 }
 
+function validateBooking() {
+  const name = document.querySelector("#name");
+  const email = document.querySelector("#email");
+  const phone = document.querySelector("#phone");
+
+  if (!name.value.trim()) {
+    bookingStatus.textContent = "Please enter your name.";
+    name.focus();
+    return false;
+  }
+
+  if (!email.value.trim() || !email.checkValidity()) {
+    bookingStatus.textContent = "Please enter a valid email address.";
+    email.focus();
+    return false;
+  }
+
+  if (!phone.value.trim() || !phone.checkValidity()) {
+    bookingStatus.textContent = "Please enter your phone number.";
+    phone.focus();
+    return false;
+  }
+
+  if (!daySelect.value) {
+    bookingStatus.textContent = "Please choose a day.";
+    daySelect.focus();
+    return false;
+  }
+
+  if (!timeSelect.value) {
+    bookingStatus.textContent = "Please choose a time.";
+    timeSelect.focus();
+    return false;
+  }
+
+  return true;
+}
+
 daySelect.addEventListener("change", checkAvailability);
 timeSelect.addEventListener("change", checkAvailability);
 
 // Save a new booking when the form is sent
 bookingForm.addEventListener("submit", function (event) {
   event.preventDefault();
+
+  if (!validateBooking()) {
+    return;
+  }
 
   const day = daySelect.value;
   const time = timeSelect.value;
