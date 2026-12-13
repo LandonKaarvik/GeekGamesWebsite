@@ -98,6 +98,29 @@ button:visited {
 	background-color: HSLA(255, 100%, 10%, 1);
 }
 
+a:link {
+	color: rgb(200,200,200);
+	font-weight: bold;
+}
+
+input:focus {
+	border: 5px dashed grey;
+	padding: 5px;
+}
+
+input:hover {
+	padding: 5px;
+	border: 2px solid grey;
+}
+
+input[type=submit]:hover, 
+input[type=reset]:hover {
+	font-size: 1.25em;
+	border-radius: 10px;
+	cursor: pointer;
+	border: 2px solid grey;
+}
+
 .AiDisclaimer {
 	position: absolute;
 	color: grey;
