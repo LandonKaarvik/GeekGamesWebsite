@@ -279,6 +279,7 @@ div::after {
 .section-image {
 	width: 100%;
 	box-sizing: border-box;
+	margin-right: 5px;
 	border-radius: 0 0 5px 5px;
 	position: relative;
 }
