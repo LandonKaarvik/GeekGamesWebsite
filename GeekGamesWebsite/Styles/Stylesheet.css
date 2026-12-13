@@ -450,6 +450,12 @@ footer img {
 	}
 }
 
+#sale {
+	width: 175;
+	transform: rotation(35deg);
+	opacity: 80%;
+}
+
 /*Table Stylesheet*/
 
 table, th, td {
