@@ -519,6 +519,14 @@ table, th, td {
 	padding: 4px;
 }
 
+form {
+	width: 100%;
+	background-color: rgb(17, 16, 45);
+	border-radius: 10px;
+	border: 5px solid white;
+	padding: 5px;
+}
+
 #booking-schedule {
 	overflow-x: auto;
 }
